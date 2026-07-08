@@ -351,7 +351,7 @@ export const languageLibraryDefault = {
 			"description": "navigation",
 			"en": "Play",
 			"es": "Jugar",
-			"ja": "演じる",
+			"ja": "プレイ",
 			"pt": "Jogar",
 			"tr": "Oynat"
 		},
